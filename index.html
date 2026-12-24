@@ -13,7 +13,7 @@
   <meta property="og:description" content="Your trusted resource for dog nutrition supplements, healthy treats, and expert guidance on dog health by life stage." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://dognutritionsupplements.com/" />
-  <meta property="og:image" content="https://dognutritionsupplements.com/assets/images/og-image.jpg" />
+  <meta property="og:image" content="https://dognutritionsupplements.com/og-card.jpg" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -1110,11 +1110,11 @@
       gap: 12px;
     }
 
-    .footer-bottom p { font-size: 0.78rem; opacity: 0.45; }
+    .footer-bottom p { font-size: 0.78rem; opacity: 0.8; }
 
     .footer-disclaimer {
       font-size: 0.72rem;
-      opacity: 0.4;
+      opacity: 0.85;
       margin-top: 20px;
       line-height: 1.7;
       border-top: 1px solid rgba(255,255,255,0.07);
@@ -1152,7 +1152,8 @@
       transition: opacity 0.6s ease, transform 0.6s ease;
     }
     .fade-in.visible { opacity: 1; transform: translateY(0); }
-  </style>
+  .logo-text span,.section-eyebrow,.explore-card .ec-arrow{color:#0b7a71}.nav-cta,.mobile-menu .mob-cta{background:#0b7a71 !important}.logo-sub{color:#5f6f86}
+</style>
 
   <!-- JSON-LD Schema -->
   <script type="application/ld+json">
@@ -1356,6 +1357,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D68NFT242K"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D68NFT242K');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 
@@ -1371,15 +1377,15 @@
     </a>
 
     <ul class="nav-links">
-      <li><a href="/dog-nutrition-guide/">Nutrition Guide</a></li>
-      <li><a href="/supplements-a-z/">Supplements A–Z</a></li>
-      <li><a href="/healthy-treats-for-dogs/">Healthy Treats</a></li>
-      <li><a href="/dog-health-by-life-stage/">Life Stage</a></li>
-      <li><a href="/ingredients-glossary/">Ingredients</a></li>
-      <li><a href="/dog-breed-nutrition/">By Breed</a></li>
-      <li><a href="/pet-health-blog/">Blog</a></li>
-      <li><a href="/recalls-and-safety/">Safety</a></li>
-      <li><a href="/ask-the-expert/" class="nav-cta">🤖 Ask Expert</a></li>
+      <li><a href="#nutrition-guide">Nutrition Guide</a></li>
+      <li><a href="#supplements">Supplements A–Z</a></li>
+      <li><a href="#treats">Healthy Treats</a></li>
+      <li><a href="#life-stage">Life Stage</a></li>
+      <li><a href="#labels">Ingredients</a></li>
+      <li><a href="#life-stage">By Breed</a></li>
+      <li><a href="#evidence">Blog</a></li>
+      <li><a href="#myths">Safety</a></li>
+      <li><a href="#questions" class="nav-cta">🤖 Questions</a></li>
     </ul>
 
     <button class="hamburger" id="hamburger" aria-label="Open menu">
@@ -1390,15 +1396,15 @@
 
 <!-- Mobile Menu -->
 <nav class="mobile-menu" id="mobileMenu">
-  <a href="/dog-nutrition-guide/">🥦 Dog Nutrition Guide</a>
-  <a href="/supplements-a-z/">💊 Supplements A–Z</a>
-  <a href="/healthy-treats-for-dogs/">🦴 Healthy Treats for Dogs</a>
-  <a href="/dog-health-by-life-stage/">📅 Dog Health by Life Stage</a>
-  <a href="/ingredients-glossary/">🔬 Ingredients Glossary</a>
-  <a href="/dog-breed-nutrition/">🐕 Dog Breed Nutrition</a>
-  <a href="/pet-health-blog/">📰 Pet Health Blog</a>
-  <a href="/recalls-and-safety/">⚠️ Recalls & Safety</a>
-  <a href="/ask-the-expert/" class="mob-cta">🤖 Ask the Expert (AI)</a>
+  <a href="#nutrition-guide">🥦 Dog Nutrition Guide</a>
+  <a href="#supplements">💊 Supplements A–Z</a>
+  <a href="#treats">🦴 Healthy Treats for Dogs</a>
+  <a href="#life-stage">📅 Dog Health by Life Stage</a>
+  <a href="#labels">🔬 Ingredients Glossary</a>
+  <a href="#life-stage">🐕 Dog Breed Nutrition</a>
+  <a href="#evidence">📰 Pet Health Blog</a>
+  <a href="#myths">⚠️ Recalls & Safety</a>
+  <a href="#questions" class="mob-cta">🤖 Common Questions</a>
 </nav>
 
 <!-- ===== HERO ===== -->
@@ -1409,8 +1415,8 @@
       <h1>Your Dog Deserves<br /><em>Better Nutrition.</em><br />Here's the Science.</h1>
       <p>Dog nutrition supplements shouldn't be confusing. We break down the ingredients, research, and life-stage needs so every dog owner can make confident, informed decisions about their dog's health.</p>
       <div class="hero-buttons">
-        <a href="/dog-nutrition-guide/" class="btn-primary">🐶 Start the Nutrition Guide</a>
-        <a href="/supplements-a-z/" class="btn-ghost">Browse All Supplements →</a>
+        <a href="#nutrition-guide" class="btn-primary">🐶 Start the Nutrition Guide</a>
+        <a href="#supplements" class="btn-ghost">Browse All Supplements →</a>
       </div>
     </div>
 
@@ -1446,11 +1452,11 @@
 <!-- ===== TRUST BAR ===== -->
 <div class="trust-bar">
   <div class="trust-inner">
-    <div class="trust-item"><span>🔬</span><span>Vet-Reviewed Information</span></div>
+    <div class="trust-item"><span>🔬</span><span>Plain-English Information</span></div>
     <div class="trust-item"><span>📚</span><span>Peer-Reviewed Sources</span></div>
     <div class="trust-item"><span>🚫</span><span>No Sponsored Product Rankings</span></div>
     <div class="trust-item"><span>🐾</span><span>Life Stage–Specific Guidance</span></div>
-    <div class="trust-item"><span>🤖</span><span>AI-Powered Expert Q&A</span></div>
+    <div class="trust-item"><span>🤖</span><span>Common Questions Answered</span></div>
   </div>
 </div>
 
@@ -1475,17 +1481,17 @@
       <div class="why-card fade-in">
         <div class="why-icon">🐕</div>
         <h3>Breed-Specific Awareness</h3>
-        <p>German Shepherds, Golden Retrievers, and French Bulldogs each have documented breed-specific nutritional risks. Our breed guides account for these real differences.</p>
+        <p>German Shepherds, Golden Retrievers, and French Bulldogs each have documented breed-specific nutritional risks. Keep your own breed in mind as you read.</p>
       </div>
       <div class="why-card fade-in">
         <div class="why-icon">🤖</div>
-        <h3>AI-Powered Q&A</h3>
-        <p>Our Ask the Expert feature uses AI to answer specific dog nutrition questions — trained on veterinary literature, not marketing copy.</p>
+        <h3>Common Questions</h3>
+        <p>The questions section covers what dog owners ask most about food and supplements.</p>
       </div>
       <div class="why-card fade-in">
         <div class="why-icon">⚠️</div>
-        <h3>Recall Monitoring</h3>
-        <p>We track FDA and USDA pet food and supplement recalls in real time. Safety is non-negotiable when it comes to what goes into your dog's body.</p>
+        <h3>Recall Safety</h3>
+        <p>Before you buy, check the FDA's list of pet food recalls. Safety is non-negotiable when it comes to what goes into your dog's body.</p>
       </div>
       <div class="why-card fade-in">
         <div class="why-icon">🦴</div>
@@ -1540,7 +1546,7 @@
 <section class="nutrients-section">
   <div class="container">
     <p class="section-eyebrow">Ingredient Deep Dives</p>
-    <h2 class="section-title">The Most Important Dog Nutrition<br />Supplements — Explained</h2>
+    <h2 id="supplements" class="section-title">The Most Important Dog Nutrition<br />Supplements — Explained</h2>
     <p class="section-intro">These are the supplements with the strongest evidence base in veterinary nutrition science. Understanding what each one does — and when your dog may need it — is the foundation of good supplementation practice.</p>
 
     <div class="nutrients-grid">
@@ -1685,7 +1691,7 @@
 <section class="lifestage-section">
   <div class="container">
     <p class="section-eyebrow">Life Stage Nutrition</p>
-    <h2 class="section-title">Dog Health Needs Change<br />at Every Stage of Life</h2>
+    <h2 id="life-stage" class="section-title">Dog Health Needs Change<br />at Every Stage of Life</h2>
     <p class="section-intro">A one-size-fits-all approach to dog nutrition ignores some of the most important variables in canine health. Select your dog's life stage to see what the research recommends.</p>
 
     <div class="lifestage-tabs">
@@ -1796,7 +1802,7 @@
   <div class="container">
     <div class="content-grid">
       <article class="content-body">
-        <h2>Understanding Dog Nutrition: The Big Picture</h2>
+        <h2 id="nutrition-guide">Understanding Dog Nutrition: The Big Picture</h2>
         <p>Dog nutrition is not simply a matter of ensuring your dog eats enough. It is a science of balancing macronutrients, micronutrients, and bioactive compounds across life stages, breeds, activity levels, and health conditions. The foundation of good canine nutrition rests on six essential nutrient categories: proteins, fats, carbohydrates, vitamins, minerals, and water.</p>
         <p>Most commercial dog foods labeled "complete and balanced" meet the minimum nutritional standards set by the Association of American Feed Control Officials (AAFCO). Meeting minimums, however, is not the same as optimizing for health. This is where targeted supplementation and dietary refinement become relevant — not as a replacement for quality food, but as a precision tool layered on top of a solid nutritional foundation.</p>
 
@@ -1809,7 +1815,7 @@
         <p>A diverse, balanced gut microbiome is associated with better immune response, lower rates of allergy and atopy, healthier body weight, and reduced rates of gastrointestinal disease in dogs. Dysbiosis — an imbalance in gut bacteria — has been linked to conditions as varied as inflammatory bowel disease, skin conditions, anxiety, and even some forms of joint inflammation.</p>
         <p>Supporting gut health through probiotic and prebiotic supplementation, high-fiber whole foods, and avoiding unnecessary antibiotic overuse is one of the most impactful nutritional investments a dog owner can make. Fermented foods such as plain, unsweetened kefir (in small amounts) and pumpkin puree are practical, whole-food options that support microbiome diversity.</p>
 
-        <h2>Healthy Treats for Dogs: What Actually Works</h2>
+        <h2 id="treats">Healthy Treats for Dogs: What Actually Works</h2>
         <p>Treats are one of the most underestimated nutritional variables in a dog's diet. They can constitute a surprisingly significant portion of daily caloric intake — in small dogs, a single commercial biscuit can represent 10% or more of their daily calorie budget. Choosing treats thoughtfully has real nutritional consequences.</p>
         <p>Whole foods make the best treats for dogs in most cases. They are minimally processed, nutrient-dense, and free from the artificial preservatives, colors, and excess sodium common in commercial treat products. The best healthy treats for dogs include:</p>
         <ul>
@@ -1823,7 +1829,7 @@
         </ul>
         <p>The 10% rule is the standard guideline: treats should constitute no more than 10% of your dog's total daily caloric intake. For a 30 lb dog eating 900 calories per day, that means no more than 90 calories from treats — about one medium carrot and a few blueberries.</p>
 
-        <h2>Reading a Dog Supplement Label</h2>
+        <h2 id="labels">Reading a Dog Supplement Label</h2>
         <p>The supplement industry for pets is substantially less regulated than the pharmaceutical sector. Unlike prescription medications, pet supplements do not require FDA approval before going to market. This means that quality, potency, and ingredient accuracy can vary dramatically between products.</p>
         <p>Key label elements to evaluate when choosing dog nutrition supplements include:</p>
         <ul>
@@ -1840,7 +1846,7 @@
           <p>📚 <strong>Learn more:</strong> The <a href="https://www.avma.org/resources-tools/pet-owners/petcare/dietary-supplements-dogs-and-cats" target="_blank" rel="noopener noreferrer" style="color: var(--teal-dark); font-weight: 600;">American Veterinary Medical Association (AVMA)</a> publishes evidence-based guidance on dietary supplements for dogs and cats — a valuable resource for any dog owner researching supplementation.</p>
         </div>
 
-        <h2>Common Nutritional Myths About Dogs</h2>
+        <h2 id="myths">Common Nutritional Myths About Dogs</h2>
         <p>Dog nutrition is an area rife with well-meaning but inaccurate advice. Some of the most persistent myths include the belief that raw diets are inherently superior to cooked diets (evidence does not support this, and raw diets carry documented pathogen risks), that grain-free diets are healthier for all dogs (they are not; the FDA investigated a potential link between grain-free diets and dilated cardiomyopathy), and that senior dogs need dramatically less protein (current WSAVA guidance contradicts this).</p>
         <p>Anecdote travels fast in online dog communities. What works impressively for one dog may be unnecessary or even harmful for another. Species-appropriate nutrition must account for individual variation — genetics, health status, gut microbiome composition, and activity level all influence how a given dog responds to any dietary intervention.</p>
         <p>Critical thinking and veterinary partnership are the most reliable tools any dog owner has. The goal of this resource is to give you the scientific vocabulary and evidence base to ask better questions — not to replace the guidance of a veterinarian who knows your individual dog.</p>
@@ -1849,20 +1855,20 @@
       <aside class="sidebar">
         <div class="sidebar-card">
           <h4>🗺️ Explore the Site</h4>
-          <a href="/dog-nutrition-guide/">🥦 Dog Nutrition Guide</a>
-          <a href="/supplements-a-z/">💊 Supplements A–Z Index</a>
-          <a href="/healthy-treats-for-dogs/">🦴 Healthy Treats for Dogs</a>
-          <a href="/dog-health-by-life-stage/">📅 Health by Life Stage</a>
-          <a href="/ingredients-glossary/">🔬 Ingredients Glossary</a>
-          <a href="/dog-breed-nutrition/">🐕 Breed-Specific Nutrition</a>
-          <a href="/pet-health-blog/">📰 Pet Health Blog</a>
-          <a href="/recalls-and-safety/">⚠️ Recalls & Safety</a>
+          <a href="#nutrition-guide">🥦 Dog Nutrition Guide</a>
+          <a href="#supplements">💊 Supplements A–Z Index</a>
+          <a href="#treats">🦴 Healthy Treats for Dogs</a>
+          <a href="#life-stage">📅 Health by Life Stage</a>
+          <a href="#labels">🔬 Ingredients Glossary</a>
+          <a href="#life-stage">🐕 Breed-Specific Nutrition</a>
+          <a href="#evidence">📰 Pet Health Blog</a>
+          <a href="#myths">⚠️ Recalls & Safety</a>
         </div>
 
         <div class="sidebar-highlight">
-          <h4>🤖 Ask the Expert</h4>
-          <p>Have a specific question about your dog's nutrition? Our AI-powered Expert draws on veterinary nutrition literature to give you a researched answer.</p>
-          <a href="/ask-the-expert/">Ask a Question →</a>
+          <h4>🤖 Common Questions</h4>
+          <p>Have a specific question about your dog's nutrition? See the questions dog owners ask most, with short answers.</p>
+          <a href="#questions">See the Questions →</a>
         </div>
 
         <div class="sidebar-card">
@@ -1887,10 +1893,10 @@
 <section class="research-section">
   <div class="container">
     <p class="section-eyebrow">Evidence Overview</p>
-    <h2 class="section-title">Dog Supplement Evidence Summary</h2>
+    <h2 id="evidence" class="section-title">Dog Supplement Evidence Summary</h2>
     <p class="section-intro">A quick-reference guide to the most commonly discussed dog nutrition supplements, their primary uses, evidence strength, and key considerations.</p>
 
-    <div class="research-table-wrap fade-in">
+    <div class="research-table-wrap fade-in" tabindex="0" role="region" aria-label="Scrollable table">
       <table>
         <thead>
           <tr>
@@ -1982,7 +1988,7 @@
 <section class="faq-section">
   <div class="container">
     <p class="section-eyebrow">Frequently Asked Questions</p>
-    <h2 class="section-title">Dog Nutrition Supplements:<br />Your Questions Answered</h2>
+    <h2 id="questions" class="section-title">Dog Nutrition Supplements:<br />Your Questions Answered</h2>
     <p class="section-intro">Eighteen of the most common questions dog owners ask about supplements, nutrition, and dog health — answered with real information, not marketing.</p>
 
     <div class="faq-list" id="faqList">
@@ -2143,58 +2149,58 @@
     <p class="section-intro">Use these guides to go deeper on the topics that matter most for your dog's health and nutrition.</p>
 
     <div class="explore-grid">
-      <a href="/dog-nutrition-guide/" class="explore-card">
+      <a href="#nutrition-guide" class="explore-card">
         <span class="ec-icon">🥦</span>
         <h3>Dog Nutrition Guide</h3>
         <p>The complete primer on macronutrients, micronutrients, and building a balanced diet for your dog.</p>
         <span class="ec-arrow">Read the Guide →</span>
       </a>
-      <a href="/supplements-a-z/" class="explore-card">
+      <a href="#supplements" class="explore-card">
         <span class="ec-icon">💊</span>
         <h3>Supplements A–Z</h3>
         <p>Every major dog supplement explained — ingredients, dosing ranges, evidence level, and what to watch for.</p>
         <span class="ec-arrow">Browse All →</span>
       </a>
-      <a href="/healthy-treats-for-dogs/" class="explore-card">
+      <a href="#treats" class="explore-card">
         <span class="ec-icon">🦴</span>
         <h3>Healthy Treats for Dogs</h3>
         <p>The best whole-food treats, calorie counts, nutritional benefits, and treats to avoid entirely.</p>
         <span class="ec-arrow">See the List →</span>
       </a>
-      <a href="/dog-health-by-life-stage/" class="explore-card">
+      <a href="#life-stage" class="explore-card">
         <span class="ec-icon">📅</span>
         <h3>Health by Life Stage</h3>
         <p>Puppy, adult, senior, and working dog nutrition needs — side by side with supplement guidance.</p>
         <span class="ec-arrow">Find Your Stage →</span>
       </a>
-      <a href="/ingredients-glossary/" class="explore-card">
+      <a href="#labels" class="explore-card">
         <span class="ec-icon">🔬</span>
         <h3>Ingredients Glossary</h3>
         <p>Decode every ingredient you've seen on a supplement or dog food label, with plain-language explanations.</p>
         <span class="ec-arrow">Open Glossary →</span>
       </a>
-      <a href="/dog-breed-nutrition/" class="explore-card">
+      <a href="#life-stage" class="explore-card">
         <span class="ec-icon">🐕</span>
         <h3>Dog Breed Nutrition</h3>
         <p>Breed-specific nutritional risks, supplement needs, and dietary considerations for 40+ breeds.</p>
         <span class="ec-arrow">Find Your Breed →</span>
       </a>
-      <a href="/pet-health-blog/" class="explore-card">
+      <a href="#evidence" class="explore-card">
         <span class="ec-icon">📰</span>
         <h3>Pet Health Blog</h3>
         <p>Research-backed articles on dog health, nutrition science, and what the latest studies actually say.</p>
         <span class="ec-arrow">Read Articles →</span>
       </a>
-      <a href="/recalls-and-safety/" class="explore-card">
+      <a href="#myths" class="explore-card">
         <span class="ec-icon">⚠️</span>
         <h3>Recalls & Safety</h3>
         <p>Current FDA and USDA pet food and supplement recalls, plus what to do if your dog consumed a recalled product.</p>
         <span class="ec-arrow">Check Recalls →</span>
       </a>
-      <a href="/ask-the-expert/" class="explore-card" style="border-color: var(--teal); background: var(--teal-pale);">
+      <a href="#questions" class="explore-card" style="border-color: var(--teal); background: var(--teal-pale);">
         <span class="ec-icon">🤖</span>
-        <h3>Ask the Expert</h3>
-        <p>Our AI-powered nutrition assistant answers your specific questions, drawing on veterinary nutrition literature.</p>
+        <h3>Common Questions</h3>
+        <p>Short answers to the questions dog owners ask most about food and supplements.</p>
         <span class="ec-arrow" style="color: var(--teal-dark); font-weight: 800;">Ask Now →</span>
       </a>
     </div>
@@ -2211,40 +2217,40 @@
       </div>
       <div class="footer-col">
         <h5>Guides</h5>
-        <a href="/dog-nutrition-guide/">Dog Nutrition Guide</a>
-        <a href="/supplements-a-z/">Supplements A–Z</a>
-        <a href="/ingredients-glossary/">Ingredients Glossary</a>
-        <a href="/healthy-treats-for-dogs/">Healthy Treats</a>
+        <a href="#nutrition-guide">Dog Nutrition Guide</a>
+        <a href="#supplements">Supplements A–Z</a>
+        <a href="#labels">Ingredients Glossary</a>
+        <a href="#treats">Healthy Treats</a>
       </div>
       <div class="footer-col">
         <h5>By Dog</h5>
-        <a href="/dog-health-by-life-stage/">Health by Life Stage</a>
-        <a href="/dog-breed-nutrition/">Breed Nutrition</a>
-        <a href="/recalls-and-safety/">Recalls & Safety</a>
-        <a href="/pet-health-blog/">Pet Health Blog</a>
+        <a href="#life-stage">Health by Life Stage</a>
+        <a href="#life-stage">Breed Nutrition</a>
+        <a href="#myths">Recalls & Safety</a>
+        <a href="#evidence">Pet Health Blog</a>
       </div>
       <div class="footer-col">
         <h5>Tools</h5>
-        <a href="/ask-the-expert/">Ask the Expert (AI)</a>
-        <a href="/recalls-and-safety/">Safety Alerts</a>
-        <a href="/dog-nutrition-guide/">Nutrient Checker</a>
-        <a href="/pet-health-blog/">Research Library</a>
+        <a href="#questions">Common Questions</a>
+        <a href="#myths">Safety Alerts</a>
+        <a href="#nutrition-guide">Nutrient Checker</a>
+        <a href="#evidence">Research Library</a>
       </div>
     </div>
 
     <div class="footer-bottom">
       <p>© 2026 DogNutritionSupplements.com — All rights reserved.</p>
       <p>
-        <a href="/privacy-policy/" style="color: rgba(255,255,255,0.4); text-decoration:none; font-size:0.75rem;">Privacy Policy</a> &nbsp;·&nbsp;
-        <a href="/terms/" style="color: rgba(255,255,255,0.4); text-decoration:none; font-size:0.75rem;">Terms of Use</a> &nbsp;·&nbsp;
-        <a href="/sitemap.xml" style="color: rgba(255,255,255,0.4); text-decoration:none; font-size:0.75rem;">Sitemap</a>
+        <a href="/privacy/" style="color: rgba(255,255,255,0.65); text-decoration:none; font-size:0.75rem;">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="/sitemap.xml" style="color: rgba(255,255,255,0.65); text-decoration:none; font-size:0.75rem;">Sitemap</a>
       </p>
     </div>
 
     <div class="footer-disclaimer">
-      <strong style="color: rgba(255,255,255,0.55);">Disclaimer:</strong> The information on DogNutritionSupplements.com is intended for educational purposes only. It does not constitute veterinary medical advice, diagnosis, or treatment. Always consult a licensed veterinarian before changing your dog's diet or starting any supplement regimen. Individual dogs vary significantly — what works for one dog may not be appropriate for another.
+      <strong style="color: rgba(255,255,255,0.8);">Disclaimer:</strong> The information on DogNutritionSupplements.com is intended for educational purposes only. It does not constitute veterinary medical advice, diagnosis, or treatment. Always consult a licensed veterinarian before changing your dog's diet or starting any supplement regimen. Individual dogs vary significantly — what works for one dog may not be appropriate for another.
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>
