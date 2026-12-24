@@ -1,7 +1,27 @@
 # Dog Nutrition Supplements
 
-> Your trusted resource for dog nutrition supplements, healthy treats for dogs, and expert guidance on dog health by life stage. Backed by science, built for dog owners.
+> Plain facts about dog food, supplements and poison risks. Every page links its veterinary or government sources. Written by Eye To Ad Media editorial, not veterinarians. No doses, no product rankings.
 
-## Pages
+Poison emergency in the US: ASPCA Poison Control (888) 426-4435 or Pet Poison Helpline 855-764-7661.
 
-- [Dog Nutrition Supplements | Science-Backed Guide to Dog Health](https://dognutritionsupplements.com/): Your trusted resource for dog nutrition supplements, healthy treats for dogs, and expert guidance on dog health by life stage. Backed by science, built for dog owners.
+## Guides
+
+- [Dog food label reader](https://dognutritionsupplements.com/dog-food-label-reader/): Convert guaranteed analysis to dry matter, compare dry and canned food fairly, and find the one line on a dog food label that matters most.
+- [Does your dog need a supplement?](https://dognutritionsupplements.com/do-dogs-need-supplements/): Most dogs on a complete food do not need supplements, and some can be harmed by them. A five-step check, a printable log and questions for your vet.
+- [How to judge a supplement](https://dognutritionsupplements.com/dog-supplement-label/): No federal agency approves most dog supplements before sale. What the label must say, what it cannot claim, and what the NASC seal does not prove.
+- [Fish oil and omega-3](https://dognutritionsupplements.com/fish-oil-for-dogs/): Omega-3 has the best evidence of any joint supplement for dogs. See what trials found, how to read EPA and DHA on the label, and when to be careful.
+- [Glucosamine and joints](https://dognutritionsupplements.com/glucosamine-for-dogs/): A review of 72 trials advised against glucosamine and chondroitin for arthritis pain in dogs. What it found, its limits, and what to ask your vet instead.
+- [My dog ate my vitamins](https://dognutritionsupplements.com/my-dog-ate-my-vitamins/): Call poison control now, even if your dog looks fine. The numbers, what to tell them, and why iron, vitamin D and xylitol are the ones to worry about.
+- [Too much vitamin D](https://dognutritionsupplements.com/vitamin-d-toxicity-in-dogs/): Vitamin D poisoning can damage a dog’s kidneys and may not show for a day or two. The signs, the hidden sources and who to call right now.
+- [Xylitol](https://dognutritionsupplements.com/xylitol-and-dogs/): Xylitol can drop a dog’s blood sugar within 20 minutes. See the products and label names to check, the signs, and the poison numbers to call now.
+- [Foods toxic to dogs](https://dognutritionsupplements.com/foods-toxic-to-dogs/): Grapes, xylitol, chocolate, onions and more. Search the list, see why each food harms dogs, and get the poison control numbers to call right now.
+- [Puppies and seniors](https://dognutritionsupplements.com/puppy-and-senior-dog-food/): Large-breed puppies need controlled calcium, not extra. Older dogs may need more protein, not less. What veterinary references say, and what to ask.
+- [Homemade dog food](https://dognutritionsupplements.com/homemade-dog-food/): UC Davis tested 200 homemade dog food recipes and 95% lacked an essential nutrient. What was missing, why rotating does not fix it, and what does.
+- [Checking a recall](https://dognutritionsupplements.com/dog-food-recalls/): Check whether your dog’s food or supplement is recalled in two minutes, what to save, and how to report a bad bag to the FDA so others are warned.
+
+## About
+
+- [About and method](https://dognutritionsupplements.com/about/)
+- [Corrections](https://dognutritionsupplements.com/corrections/)
+- [Advertising policy](https://dognutritionsupplements.com/advertising-policy/)
+- [Contact](https://dognutritionsupplements.com/contact/)

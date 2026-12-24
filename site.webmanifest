@@ -20,11 +20,11 @@
     }
   ],
   "name": "Dog Nutrition Supplements",
-  "short_name": "Dog Nutrition Supplements",
+  "short_name": "Dog Nutrition",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff"
+  "background_color": "#fffdf7",
+  "theme_color": "#f6c84c"
 }
